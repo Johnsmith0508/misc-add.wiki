@@ -8,4 +8,4 @@ Have you ever thaught to yourself "Diamond Tools Are Just Too Cheap"? Or mabe yo
 
 Just like normal tools, but with emeralds.
 
-**WARNING** thare is a configuration value to make the tools require blockse of emerald, ore worse, dense emrald blocks (83 emrealds **EACH**)
+**WARNING** thare is a configuration value to make the tools require blockse of emerald, or worse, dense emrald blocks (83 emrealds **EACH**)
