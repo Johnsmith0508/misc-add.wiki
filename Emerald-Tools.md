@@ -1,6 +1,6 @@
 # General Info
 
-Have you ever thaught to yourself "Diamond Tools Are Just Too Cheap"? Or mabe you were wondering what to do with **all** of thoes emeralds you had lying around? Well look no further, because emerald tools are the most outrageously expensive tools you will probably ever find, need I say more?
+Have you ever thought to yourself "Diamond Tools Are Just Too Cheap"? Or maybe you were wondering what to do with **all** of those emeralds you had lying around? Well look no further, because emerald tools are the most outrageously expensive tools you will probably ever find, need I say more?
 
 
 # Crafting
@@ -8,4 +8,4 @@ Have you ever thaught to yourself "Diamond Tools Are Just Too Cheap"? Or mabe yo
 
 Just like normal tools, but with emeralds.
 
-**WARNING** thare is a configuration value to make the tools require blockse of emerald, or worse, dense emrald blocks (83 emrealds **EACH**)
+**WARNING** there is a configuration value to make the tools require blocks of emerald, or worse, dense emerald blocks (83 emeralds **EACH**)
