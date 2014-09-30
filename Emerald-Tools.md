@@ -1,6 +1,6 @@
 # General Info
 
-Have you ever thought to yourself "Diamond Tools Are Just Too Cheap"? Or maybe you were wondering what to do with **all** of those emeralds you had lying around? Well look no further, because emerald tools are the most outrageously expensive tools you will probably ever find, need I say more?
+Have you ever thought to yourself "Diamond Tools Are Just Too Cheap"? Or maybe you were wondering what to do with **all** of those emeralds you had lying around? Well look no further, because emerald tools are the most outrageously expensive tools you will ever find (not guaranteed), need I say more?
 
 
 # Crafting
