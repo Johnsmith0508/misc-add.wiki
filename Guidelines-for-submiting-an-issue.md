@@ -13,4 +13,4 @@ if not, click ont the big green `new issue` button
 for my repositories, the issue reports generaly look like `[version#] brief discription of issue`. an example of it done corectly could be `[1.7.10-1.4] Uncrafting of Dense Blocks`.
 
 ## Writing the body
-the body should be brief, but fully explain the issue. if it crahes the game, a link to a [pastebin](http://www.pastebin.com), or a [gist](http://gist.github.com) should be included someware in the report
+the body should be brief, but fully explain the issue. if it crahes the game, a link to a [pastebin](http://www.pastebin.com), or a [gist](http://gist.github.com) should be included someware in the report. pictures are always aprecated and can be droped in the bar at the bottom, or pasting them. the main body is parsed in markdown, so make it look good. some of the gudes i have used are from [markdown here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) and [github guides](https://guides.github.com/features/mastering-markdown/)
