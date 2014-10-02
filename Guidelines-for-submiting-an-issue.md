@@ -1,10 +1,10 @@
-So, you found an issue in my code? or do you have an idea for the mod? you should read this article before continuing, so that your issue is not marked as invalid and closed. (hint: if you are in a rush, read the section headers to get a _brief_ overview)
+So, you found an issue in my code? or do you have an idea for the mod? you should read this article before continuing, so that your issue is not marked as invalid and closed.
 
 ## Starting
 first off, it is sugested that you do these steps all at once, after you read this entire article.
 
 
-if you are stuck on finding the issue tracker, click on the circled ! or just click [here](https://github.com/Johnsmith0508/misc-add/issues). the first thing you should do when you get thare is look for others that address the same issue (the search bar is a great help). if that is the case, write a comment on it saying somthing along the lines of
+if you are stuck on finding the issue tracker, click on the circled ! or just click [here](https://github.com/Johnsmith0508/misc-add/issues). the first thing you should do when you get thare is look for other issues that address the same thing (the search bar is a great help). if that is the case, write a comment on it saying somthing along the lines of
 > can confirm {insert relevent information here}
 
 if not, click ont the big green `new issue` button
