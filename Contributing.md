@@ -1,6 +1,6 @@
 So, you want to see a feature added to the mod, but you are growing inpatient with the mod dev? this is the solution.
 
- _note:_ this tutorial assumes that you have some form of git installed on your computer, ant that you have a basic understanding of java.
+> _note:_ this tutorial assumes that you have some form of git installed on your computer, and that you have a basic understanding of java.
 
 ##Setting up
 first, you need to make a fork of the repository, to save your code to, and make pull request from. this is done by clicking the "fork" button at the top of the page. next, you must download the code. to do this on PC, simply type
