@@ -1,4 +1,5 @@
 So, you found an issue in my code? or do you have an idea for the mod? you should read this article before continuing, so that your issue is not marked as invalid and closed.
+__NOTE__: if you are using an experamental version, visit [this part](https://github.com/Johnsmith0508/misc-add/wiki/bug-reports-for-the-experimental-builds) also
 
 ## Starting
 first off, it is suggested that you do these steps all at once, after you read this entire article.
