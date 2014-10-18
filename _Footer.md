@@ -1,1 +1,1 @@
-This is a temporary footer until @King-INF3RN0 makes me a custom footer :angry:
+This is a temporary footer until @King-INF3RN0 makes me a custom footer :angry: ok
