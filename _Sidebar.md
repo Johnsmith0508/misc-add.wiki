@@ -1,1 +1,0 @@
-Latest Build: [![Build Status](https://travis-ci.org/Johnsmith0508/misc-add.svg?branch=master)](https://travis-ci.org/Johnsmith0508/misc-add)
