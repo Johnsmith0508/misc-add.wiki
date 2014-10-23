@@ -1,8 +1,8 @@
-# ----====[Misc-Add]====----
+#Misc-Add
 
 by Johnsmith0508
 
-Wiki by @King-INF3RN0
+<sub>Wiki by @King-INF3RN0</sub>
 
 This mod is fairly self-explanatory. It adds miscellaneous blocks and helpful things into Minecraft.
 
